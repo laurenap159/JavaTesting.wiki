@@ -1,0 +1,1 @@
+A unit test will test the functionality of a single unit of code (method, class, or small module).
